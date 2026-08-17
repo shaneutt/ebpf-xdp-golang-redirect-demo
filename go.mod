@@ -1,7 +1,7 @@
 module github.com/shaneutt/ebpf-xdp-golang-redirect-demo
 
-go 1.19
+go 1.25.0
 
-require github.com/cilium/ebpf v0.9.3
+require github.com/cilium/ebpf v0.22.0
 
-require golang.org/x/sys v0.0.0-20220928140112-f11e5e49a4ec // indirect
+require golang.org/x/sys v0.43.0 // indirect
